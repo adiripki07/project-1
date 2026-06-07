@@ -1,0 +1,123 @@
+*, html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    height: 100vh;
+    font-family: fantasy;
+    background-image: url(bg-flupow.jpg);
+    /* background: linear-gradient(to right, #4facfe, #00f2fe); */
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+}
+
+section {
+    box-sizing: border-box;
+    padding: 1em;
+   
+    height: 100vh;
+}
+
+.judul {
+    text-align: center;
+    margin-top: 2em;
+    margin-bottom: 2em;
+    color: white;
+    font-size: 50px;
+    font-weight: 100;
+}
+
+.container {
+    display: flex;
+    gap: 0;
+    justify-content: center;
+        
+}
+
+.card {
+   text-align: center;
+    color: white;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+   border-radius: 20px;
+   height: 300px;
+   width: 250px;
+   display: flex;
+   flex-direction: column;
+   gap: 15px;
+   margin: 12px;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    
+}
+
+.card:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    transform: rotate(3deg); 
+    transition: transform 0.3s ease; 
+}
+
+.number {
+    font-size: 50px;
+    margin-top: 15px;
+    
+}
+
+.title {
+    font-size: 30px;
+    color: black;
+    font-weight: 100;
+}
+
+img {
+    margin-bottom: 15px;
+}
+
+.btn {
+    padding: .8em;
+    margin: 0 30px;
+    background-color: antiquewhite;
+    border: none;
+    border-radius: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+a:hover, .btn:hover {
+    background-color: gray;
+    color: lightblue;
+    display: inline-block; 
+    transform: rotate(-10deg); 
+    transition: transform 0.3s ease; 
+    cursor: pointer;
+}
+
+@media screen and (min-width: 420px) and (max-width: 760px) {
+    
+
+    .container {
+        display:flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 2px;
+    }
+
+    .card {
+        width: 100%;
+        height: auto;
+        margin: 10px;
+        padding: 0;
+        justify-content: center;
+    }
+
+   .btn {
+    width: auto;
+    margin: 0px 80px 20px 80px;
+   }
+}
